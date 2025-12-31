@@ -5,11 +5,11 @@ using namespace std;
 int main(int argc, char** argv) {
 
 	int n;
-	cout<<"請輸入一個數值:";
+	cout<<"嚙請選蕭J嚙瑾嚙諉數哨蕭:";
 	cin>>n;
 	if(0 <=n && n<= 100)
 	{
-		printf("yes");
+		printf("yes123");
 	} 
 	else
 	{
